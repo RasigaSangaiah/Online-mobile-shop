@@ -1,0 +1,106 @@
+:root {
+  --primary: #0d3b66;
+  --accent: #ee6c4d;
+  --bg-light: #f7f9fc;
+}
+
+body {
+  background-color: var(--bg-light);
+  font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+.navbar-brand {
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+.btn-primary-custom {
+  background-color: var(--primary);
+  border-color: var(--primary);
+  color: #fff;
+}
+
+.btn-primary-custom:hover {
+  background-color: #092a4a;
+  color: #fff;
+}
+
+.btn-accent {
+  background-color: var(--accent);
+  border-color: var(--accent);
+  color: #fff;
+}
+
+.btn-accent:hover {
+  background-color: #d65a3b;
+  color: #fff;
+}
+
+.product-card {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid #eaeaea;
+  height: 100%;
+}
+
+.product-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.08);
+}
+
+.product-card img {
+  height: 200px;
+  object-fit: contain;
+  background: #fff;
+  padding: 10px;
+}
+
+.hero-banner {
+  background: linear-gradient(120deg, var(--primary), #1d5b8f);
+  color: #fff;
+  border-radius: 16px;
+  padding: 50px 30px;
+  margin-bottom: 30px;
+}
+
+footer {
+  background-color: var(--primary);
+  color: #fff;
+  padding: 30px 0;
+  margin-top: 60px;
+}
+
+.brand-pill {
+  border-radius: 20px;
+  padding: 6px 16px;
+  border: 1px solid var(--primary);
+  color: var(--primary);
+  background: #fff;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+.brand-pill.active,
+.brand-pill:hover {
+  background: var(--primary);
+  color: #fff;
+}
+
+.status-badge-Pending { background-color: #f0ad4e; }
+.status-badge-Processing { background-color: #5bc0de; }
+.status-badge-Shipped { background-color: #337ab7; }
+.status-badge-Delivered { background-color: #5cb85c; }
+
+.dashboard-card {
+  border-radius: 14px;
+  padding: 24px;
+  color: #fff;
+}
+
+.spinner-wrap {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 300px;
+}
